@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+</head>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Porsche Login</title>
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet">
+<link rel="stylesheet" href="details.css">
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+<header>
+        
+<nav class="navbar">
+
+        <h2 class="logo">PORSCHE</h2>
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">Models</a>
+            <a href="#">Comparison</a>
+            <a href="#">Brochures</a>
+            <a href="#">about us</a>
+            <a href="#">Contact</a>
+        </div>
+        <div class="nav-icons">
+            <a href="#" onclick="openAccount()"><i class="ri-user-line"></i></a>
+            <a href="#"><i class="ri-search-line"></i></a>
+            <a href="javascript:void(0)" onclick="toggleTheme()">
+            <i class="ri-toggle-line"></i> 
+            </a>
+        </div>
+
+        <div class="toggle" onclick="openNav()">
+                <i class="ri-menu-line"></i>
+        </div>
+
+</nav>
+</header>
+<div id="accountBox" class="account-box hidden">
+    <h3>Account</h3>
+    <p id="accName">Name: ---</p>
+    <p id="accEmail">Email: ---</p>
+    <p id="accPhone">Phone: ---</p>
+    <p id="accTitle">Title: ---</p>
+
+    <button onclick="closeAccount()">Close</button>
+</div>
+
+<div class="background-container">
+
+    <div class="car-info">
+        <h2>Porsche 911</h2>
+        <p>Timeless icon. Performance redefined.</p>
+        <div class="line"></div>
+    </div>
+
+    <div class="login-card">
+
+        <div class="tabs">
+            <span class="tab active" id="loginTab">Login</span>
+            <span class="tab" id="signupTab">Sign up</span>
+        </div>
+
+        <form class="form">
+
+            <div id="signupFields" class="hidden">
+                <select id="title">
+                    <option>Mr</option>
+                    <option>Ms</option>
+                </select>
+
+                <input type="text"id="firstName" placeholder="First Name">
+                <input type="text" id="lastName" placeholder="Last Name">
+
+                <div id="phoneField" class="hidden">
+                    <input type="tel" id="phone" placeholder="Phone Number">
+                </div>
+            </div>
+
+            <input type="email" placeholder="Email" required>
+
+            <div class="password-wrapper">
+                <input type="password" id="passwordField" placeholder="Password" required>
+                <i class="fa-solid fa-eye" id="togglePassword"></i>
+            </div>
+
+            <button type="submit" id="submitBtn">LOGIN</button>
+            <div id="userinfo"></div>
+
+        </form>
+    </div>
+</div>
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-logo">
+            <h2>PORSCHE</h2>
+            <p>Driven by Passion. Engineered for Excellence.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Models</a></li>
+                <li><a href="#">Comparison</a></li>
+                <li><a href="#">Brochures</a></li>
+                <li><a href="#">about us</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+    <div class="footer-social">
+        <h3>Follow Us</h3>
+        <div class="icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+    </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+        <p>© 2026 Porsche. All Rights Reserved by our team.</p>
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
